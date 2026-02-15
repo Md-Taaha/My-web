@@ -1,0 +1,93 @@
+{
+    "profile": {
+        "name": "Mohamed Taaha Hameed A",
+        "title": "B.Tech ECE Student",
+        "university": "VIT Chennai",
+        "cgpa": "8.79",
+        "tagline": "Engineering at the Speed of Thought: Defying the Gravity of Hardware.",
+        "about": "An enthusiastic B.Tech ECE student at VIT Chennai (8.79 CGPA) who bridges the gap between hardware engineering, Generative AI automation, and business strategy.",
+        "email": "mdthaaha@gmail.com",
+        "phone": "+91 9940485919",
+        "links": {
+            "github": "https://github.com/Md-Taaha",
+            "linkedin": "https://www.linkedin.com/in/mdthaaha",
+            "hackerrank": "https://www.hackerrank.com/profile/mdthaaha",
+            "codechef": "https://www.codechef.com/users/mdthaaha"
+        }
+    },
+    "skills": {
+        "ece": [
+            "Verilog",
+            "Cadence",
+            "Matlab",
+            "VLSI Design"
+        ],
+        "cse": [
+            "Python (Gold Badge)",
+            "Java (Silver Badge)",
+            "C++"
+        ],
+        "selfLearned": [
+            "n8n Automation",
+            "Vibe Coding",
+            "Market Analysis",
+            "Generative AI"
+        ]
+    },
+    "projects": [
+        {
+            "id": "sih-2025",
+            "title": "SIH 2025: IoT Microgrid Monitoring",
+            "description": "An ESP32 system for rural energy with predictive maintenance and weather forecasting.",
+            "tech": [
+                "ESP32",
+                "IoT",
+                "Predictive AI"
+            ]
+        },
+        {
+            "id": "ultrasonic",
+            "title": "Ultrasonic Object Detector",
+            "description": "An Arduino-based spatial awareness project.",
+            "tech": [
+                "Arduino",
+                "Sensors",
+                "C++"
+            ]
+        },
+        {
+            "id": "analog-vlsi",
+            "title": "Analog & VLSI Focus",
+            "description": "Showcasing current work in VLSI design and transistor-based water level indicators.",
+            "tech": [
+                "VLSI",
+                "Transistors",
+                "Circuit Design"
+            ]
+        }
+    ],
+    "strategies": [
+        {
+            "title": "Business Building & Marketing",
+            "description": "Highlighting strategic planning and finance enthusiast interests."
+        },
+        {
+            "title": "AI Workflow Architect",
+            "description": "Showing how I use n8n and AI tools to solve real-world problems."
+        }
+    ],
+    "milestones": [
+        {
+            "title": "Academic Excellence",
+            "description": "8.79 CGPA at VIT Chennai"
+        },
+        {
+            "title": "Leadership",
+            "description": "Organized 4-hour stall event for Microsoft Innovations Club"
+        },
+        {
+            "title": "Skill Mastery",
+            "description": "HackerRank Gold Badge in Python"
+        }
+    ]
+}
