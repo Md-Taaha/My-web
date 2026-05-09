@@ -1,25 +1,53 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
+const spaceGrotesk = Space_Grotesk({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
+const jetBrainsMono = JetBrains_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
 import MeshBackground from "@/components/MeshBackground";
 import Navbar from "@/components/Navbar";
-
-// ... existing imports ...
+import SpotlightBackground from "@/components/SpotlightBackground";
 
 export const metadata: Metadata = {
-  title: "Engineering at the Speed of Thought | Portfolio",
-  description: "B.Tech ECE Student Portfolio | AI, IoT, & Business Strategy",
+  metadataBase: new URL("http://127.0.0.1:3000"),
+  title: "Mohamed Taaha | VIT Chennai Electronics & AI Automation Portfolio",
+  description:
+    "Portfolio of Mohamed Taaha Hameed A. - ECE Student at VIT Chennai specializing in ESP32 IoT, VLSI, and AI Automation.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+  },
+  openGraph: {
+    title: "Mohamed Taaha | VIT Chennai Electronics & AI Automation Portfolio",
+    description:
+      "Portfolio of Mohamed Taaha Hameed A. - ECE Student at VIT Chennai specializing in ESP32 IoT, VLSI, and AI Automation.",
+    type: "website",
+    images: [
+      {
+        url: "/portfolio-preview.svg",
+        width: 1200,
+        height: 630,
+        alt: "Mohamed Taaha electronics and AI automation portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mohamed Taaha | VIT Chennai Electronics & AI Automation Portfolio",
+    description:
+      "Portfolio of Mohamed Taaha Hameed A. - ECE Student at VIT Chennai specializing in ESP32 IoT, VLSI, and AI Automation.",
+    images: ["/portfolio-preview.svg"],
+  },
 };
 
 export default function RootLayout({
@@ -30,11 +58,12 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased relative min-h-screen selection:bg-cyan-500/30 text-slate-300`}
+        className={`${spaceGrotesk.variable} ${jetBrainsMono.variable} antialiased relative min-h-screen selection:bg-[#6ee7f9]/25 text-slate-300`}
       >
         <MeshBackground />
+        <SpotlightBackground />
         <Navbar />
-        <main className="relative z-10 font-[family-name:var(--font-geist-sans)]">
+        <main className="relative z-10 font-[family-name:var(--font-body-tech)]">
           {children}
         </main>
       </body>

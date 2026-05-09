@@ -1,0 +1,16 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#070A0F"/>
+  <circle cx="220" cy="145" r="240" fill="#6EE7F9" fill-opacity=".2"/>
+  <circle cx="930" cy="485" r="270" fill="#34D399" fill-opacity=".12"/>
+  <circle cx="900" cy="110" r="180" fill="#FBBF24" fill-opacity=".08"/>
+  <path d="M0 520h1200" stroke="white" stroke-opacity=".08"/>
+  <path d="M120 0v630M300 0v630M480 0v630M660 0v630M840 0v630M1020 0v630" stroke="white" stroke-opacity=".05"/>
+  <rect x="90" y="96" width="1020" height="438" rx="28" fill="white" fill-opacity=".045" stroke="white" stroke-opacity=".14"/>
+  <text x="140" y="232" fill="#EFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800">Mohamed Taaha</text>
+  <text x="142" y="306" fill="#6EE7F9" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Electronics &amp; AI Automation Portfolio</text>
+  <text x="142" y="382" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="30">ESP32 IoT builds · VLSI design · AI-driven workflows</text>
+  <rect x="142" y="430" width="210" height="54" rx="8" fill="#6EE7F9"/>
+  <text x="174" y="466" fill="#070A0F" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800">VIT Chennai</text>
+  <rect x="900" y="170" width="120" height="120" rx="18" fill="#070A0F" stroke="#6EE7F9" stroke-width="4"/>
+  <text x="926" y="252" fill="#EFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="900">M</text>
+</svg>

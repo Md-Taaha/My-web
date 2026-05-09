@@ -1,11 +1,11 @@
 {
     "profile": {
         "name": "Mohamed Taaha Hameed A",
-        "title": "B.Tech ECE Student",
+        "title": "Electronics Engineer in Training",
         "university": "VIT Chennai",
         "cgpa": "8.79",
-        "tagline": "Engineering at the Speed of Thought: Defying the Gravity of Hardware.",
-        "about": "An enthusiastic B.Tech ECE student at VIT Chennai (8.79 CGPA) who bridges the gap between hardware engineering, Generative AI automation, and business strategy.",
+        "tagline": "I design practical technology at the intersection of embedded systems, AI automation, and product strategy.",
+        "about": "B.Tech Electronics and Communication Engineering student at VIT Chennai with an 8.79 CGPA. I build hardware-informed software, prototype connected systems, and use AI workflows to move ideas from concept to usable product faster.",
         "email": "mdthaaha@gmail.com",
         "phone": "+91 9940485919",
         "links": {
@@ -29,7 +29,7 @@
         ],
         "selfLearned": [
             "n8n Automation",
-            "Vibe Coding",
+            "AI-Driven Prototyping",
             "Market Analysis",
             "Generative AI"
         ]
@@ -37,8 +37,11 @@
     "projects": [
         {
             "id": "sih-2025",
-            "title": "SIH 2025: IoT Microgrid Monitoring",
-            "description": "An ESP32 system for rural energy with predictive maintenance and weather forecasting.",
+            "title": "IoT Microgrid Monitoring",
+            "impact": "Improves rural energy visibility with connected sensing and predictive signals.",
+            "description": "A rural-energy monitoring concept built around ESP32 data collection, predictive maintenance signals, and weather-aware decision support for more reliable microgrid operations.",
+            "projectUrl": "#projects",
+            "githubUrl": "https://github.com/Md-Taaha",
             "tech": [
                 "ESP32",
                 "IoT",
@@ -48,7 +51,10 @@
         {
             "id": "ultrasonic",
             "title": "Ultrasonic Object Detector",
-            "description": "An Arduino-based spatial awareness project.",
+            "impact": "Turns sensor readings into fast, usable obstacle-awareness feedback.",
+            "description": "An Arduino-based sensing project that converts real-time distance measurements into a simple, responsive spatial awareness system for obstacle detection.",
+            "projectUrl": "#projects",
+            "githubUrl": "https://github.com/Md-Taaha",
             "tech": [
                 "Arduino",
                 "Sensors",
@@ -58,7 +64,10 @@
         {
             "id": "analog-vlsi",
             "title": "Analog & VLSI Focus",
-            "description": "Showcasing current work in VLSI design and transistor-based water level indicators.",
+            "impact": "Connects transistor-level fundamentals with practical circuit design thinking.",
+            "description": "A focused learning track in circuit design, VLSI fundamentals, and transistor-level thinking, connecting academic theory with practical sensing applications.",
+            "projectUrl": "#projects",
+            "githubUrl": "https://github.com/Md-Taaha",
             "tech": [
                 "VLSI",
                 "Transistors",
@@ -68,26 +77,28 @@
     ],
     "strategies": [
         {
-            "title": "Business Building & Marketing",
-            "description": "Highlighting strategic planning and finance enthusiast interests."
+            "title": "Product and Market Thinking",
+            "description": "I study positioning, user needs, and business fundamentals so engineering work can become clear, useful, and commercially relevant."
         },
         {
-            "title": "AI Workflow Architect",
-            "description": "Showing how I use n8n and AI tools to solve real-world problems."
+            "title": "AI Workflow Design",
+            "description": "I use n8n and generative AI tools to automate repetitive work, connect services, and accelerate prototypes without losing engineering discipline."
         }
     ],
     "milestones": [
         {
-            "title": "Academic Excellence",
-            "description": "8.79 CGPA at VIT Chennai"
+            "title": "Academic Consistency",
+            "description": "Maintaining an 8.79 CGPA while building skills across electronics, software, automation, and applied AI."
         },
         {
-            "title": "Leadership",
-            "description": "Organized 4-hour stall event for Microsoft Innovations Club"
+            "title": "Club Leadership",
+            "description": "Coordinated a four-hour stall event for the Microsoft Innovations Club, balancing planning, execution, and team communication."
         },
         {
-            "title": "Skill Mastery",
-            "description": "HackerRank Gold Badge in Python"
+            "title": "Problem-Solving Practice",
+            "description": "Earned a HackerRank Gold Badge in Python through consistent practice and structured programming fundamentals.",
+            "linkLabel": "HackerRank Gold Badge",
+            "linkUrl": "https://www.hackerrank.com/profile/mdthaaha"
         }
     ]
 }
